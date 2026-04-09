@@ -1,0 +1,2 @@
+from routes.application_routes import ApplicationResource, ApplicationDetailResource, ApplicationListResource
+from routes.dashboard_routes import DashboardResource
